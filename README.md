@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="./assets/background.webp" width="100%" alt="来自个人网站的背景封面：蓝紫色调的动漫壁纸" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/background.webp" />
+    <img src="./assets/background.gif" width="100%" alt="来自个人网页背景视频的循环动态封面" />
+  </picture>
 </p>
 
 <h1 align="center">Hi, I'm Gardenia 🌿 · 张袖</h1>
@@ -28,27 +31,13 @@
 - **完整产品交付**：使用 Java、Python 和 TypeScript，连接后端服务、智能体与前端体验。
 - **开源实践**：为 Apache GeaFlow 贡献双时态记忆回放与 Temporal Oracle，相关 PR 已合并至上游。
 
-## Achievements · 成就与开源里程碑
+## Open source · 开源里程碑
 
-<table>
-  <tr>
-    <td align="center" width="180">
-      <a href="https://github.com/Gardenia-zx?achievement=pull-shark&amp;tab=achievements">
-        <img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-bronze.png" width="112" alt="GitHub Pull Shark 铜级成就" />
-      </a><br />
-      <strong>Pull Shark · x2</strong><br />
-      <sub>GitHub 铜级成就</sub>
-    </td>
-    <td>
-      <strong>Apache GeaFlow · Upstream Contribution</strong><br /><br />
-      <a href="https://github.com/apache/geaflow/pull/873"><strong>#873 · Temporal Oracle for Bitemporal Memory Replay</strong></a><br />
-      已合并至 <code>apache/geaflow</code> 的 <code>master</code> 分支。<br /><br />
-      双时态记忆建模 · 确定性回放 · 增量一致性验证<br />
-      时态查询 · 规范化快照 · 状态恢复与 GeaFlow 集成<br /><br />
-      <a href="https://github.com/apache/geaflow/pull/873">查看已合并 PR →</a>
-    </td>
-  </tr>
-</table>
+**[Apache GeaFlow #873 · Temporal Oracle for Bitemporal Memory Replay](https://github.com/apache/geaflow/pull/873)**
+
+已合并至 `apache/geaflow` 的 `master` 分支。贡献覆盖双时态记忆建模、确定性回放、增量一致性验证、时态查询、规范化快照，以及状态恢复与 GeaFlow 集成。
+
+[查看已合并 PR →](https://github.com/apache/geaflow/pull/873)
 
 ## Featured projects · 项目实践
 
