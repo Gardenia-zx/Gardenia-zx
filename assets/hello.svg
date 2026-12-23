@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="140" viewBox="0 0 1300 140" role="img" aria-labelledby="title desc">
+  <title id="title">Hello hello. I'm Gardenia, building agents and ideas.</title>
+  <desc id="desc">An olive-colored, two-line typewriter greeting for Gardenia.</desc>
+  <style>
+    text { font-family: Inconsolata, Consolas, "Liberation Mono", monospace; font-size: 50px; font-weight: 500; fill: #a7a459; }
+    .reveal { transform: scaleX(0); transform-box: fill-box; transform-origin: left center; }
+    .first { animation: type-first 1.2s steps(11, end) .3s forwards; }
+    .second { animation: type-second 3s steps(41, end) 1.9s forwards; }
+    .cursor { fill: #a7a459; opacity: 0; animation: blink 1s step-end 4.9s infinite; }
+    @keyframes type-first { to { transform: scaleX(1); } }
+    @keyframes type-second { to { transform: scaleX(1); } }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { animation: none; transform: scaleX(1); }
+      .cursor { animation: none; opacity: 0; }
+    }
+  </style>
+  <defs>
+    <clipPath id="line-one"><rect class="reveal first" x="485" y="0" width="330" height="66" /></clipPath>
+    <clipPath id="line-two"><rect class="reveal second" x="35" y="70" width="1230" height="66" /></clipPath>
+  </defs>
+  <text x="650" y="50" text-anchor="middle" clip-path="url(#line-one)">Hello hello</text>
+  <text x="650" y="120" text-anchor="middle" clip-path="url(#line-two)">I'm Gardenia, building agents and ideas.</text>
+  <rect class="cursor" x="1255" y="78" width="3" height="48" />
+</svg>
